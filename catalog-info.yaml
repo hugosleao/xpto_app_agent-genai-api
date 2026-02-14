@@ -1,0 +1,18 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: xpto_app_agent-genai-api
+  description: Aplicação de Agent GenAI
+  annotations:
+    github.com/project-slug: hugosleao/xpto_app_agent-genai-api
+    backstage.io/techdocs-ref: dir:.
+  tags:
+    - python
+    - fastapi
+    - api
+    - rest
+spec:
+  type: service
+  lifecycle: experimental
+  owner: hugosleao
+  system: platform

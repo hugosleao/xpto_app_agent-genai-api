@@ -1,0 +1,8 @@
+site_name: 'xpto_app_agent-genai-api'
+site_description: 'Documentação técnica - Aplicação de Agent GenAI'
+
+nav:
+  - Home: index.md
+
+plugins:
+  - techdocs-core
